@@ -10,7 +10,7 @@ pipeline {
   stages {
     stage('Checkout from GitHub') {
       steps {
-        git branch: 'main', url: 'https://github.com<username>/<repo>.git'
+        git branch: 'main', url: 'https://github.com/jmmeher-git/playwright-pytest-framework1.git'
       }
     }
     stage('Install Dependencies') {
