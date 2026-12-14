@@ -1,0 +1,22 @@
+# Virtual Environments
+venv/
+.venv/
+
+# IDE & OS
+.idea/
+.DS_Store
+
+# Environment Variables (Sensitive)
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Pytest & Playwright Artifacts
+.pytest_cache/
+test-results/
+.test_results/
+allure-results/
+screenshots/
+report.html

@@ -1,0 +1,4 @@
+[
+  {"username": "standard_user", "password": "secret_sauce", "expected":  "Products", "is_valid": true},
+  {"username": "standard_user", "password": "secret_sauce123", "expected":  "password do not match", "is_valid": false }
+]
